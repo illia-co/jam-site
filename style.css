@@ -82,6 +82,8 @@ ul { list-style: none; padding: 0; }
 .lead { max-width: 31em; font: 400 var(--lead); color: var(--muted); text-wrap: pretty; }
 .go { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
 .coming { margin-top: 16px; font: 700 var(--lead); }
+.follow { margin-top: 8px; font: 400 var(--small); color: var(--muted); }
+.follow a { color: var(--text); text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
 @media (min-width: 700px) {
   .under { display: grid; grid-template-columns: 1fr auto; gap: 48px; align-items: start; }
   .under .go, .under .coming { margin-top: 0; }
@@ -257,6 +259,7 @@ details p { padding: 0 48px 20px 0; max-width: 38em; color: var(--muted); }
 
 footer .wide { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px; padding-block: 28px; }
 footer nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
+footer nav.social { margin-left: auto; }
 footer a { min-width: 44px; padding: 11px 0; font: 400 var(--small); color: var(--muted); text-decoration: none; }
 footer a:hover, footer a[aria-current] { color: var(--text); }
 footer a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
