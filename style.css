@@ -241,7 +241,8 @@ details p { padding: 0 48px 20px 0; max-width: 38em; color: var(--muted); }
 .doc section:first-of-type { margin-top: 48px; }
 .doc h2 { font: 700 var(--lead); font-family: var(--display); letter-spacing: -0.02em; text-wrap: wrap; }
 .doc section p, .doc section ul { margin-top: 12px; max-width: 40em; color: var(--muted); }
-.doc section a { color: var(--text); text-decoration-thickness: 1.5px; }
+.doc section a { color: var(--text); text-decoration-thickness: 1.5px; overflow-wrap: anywhere; }
+.doc section p.lines { line-height: 1.6; }
 .doc ul { padding-left: 20px; list-style: disc; }
 .doc li { padding-left: 4px; margin-top: 4px; }
 .doc .btn { margin-top: 32px; }
